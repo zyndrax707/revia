@@ -208,7 +208,7 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 Revia is free, open source, and 100% local. If it helps you study more effectively, you can support the project on Ko-fi:
 
 <a href="https://ko-fi.com/W0S12CUS0Q">
-  <img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="36" alt="Support me on Ko-fi" />
+  <img src="https://img.shields.io/badge/Support%20Revia%20on%20Ko--fi-4F46E5?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Revia on Ko-fi" />
 </a>
 
 ---
