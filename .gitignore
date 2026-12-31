@@ -1,0 +1,46 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+pip-wheel-metadata/
+
+# Local SQLite databases, logs & user data (NEVER commit personal study data)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Build & release staging
+build/
+dist/
+release_dist/
+*.spec
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

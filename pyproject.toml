@@ -1,0 +1,11 @@
+[project]
+name = "revia"
+version = "0.1.0"
+description = "Local-first AI study & flashcard application powered by Ollama, FastAPI, and SQLite."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
