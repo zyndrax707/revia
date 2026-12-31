@@ -20,13 +20,13 @@
   </p>
 
   <p>
-    <a href="#-key-features">Features</a> •
-    <a href="#-interface-preview">Preview</a> •
-    <a href="#-quick-start-windows">Quick Start</a> •
-    <a href="#-ollama--ai-models">Ollama Setup</a> •
-    <a href="#-tech-stack">Tech Stack</a> •
-    <a href="#-faq--troubleshooting">FAQ</a> •
-    <a href="#-version-française">Français</a>
+    <a href="#key-features">Features</a> •
+    <a href="#interface-preview">Preview</a> •
+    <a href="#quick-start-windows">Quick Start</a> •
+    <a href="#ollama--ai-models">Ollama Setup</a> •
+    <a href="#tech-stack">Tech Stack</a> •
+    <a href="#faq--troubleshooting">FAQ</a> •
+    <a href="#version-française">Français</a>
   </p>
 </div>
 
@@ -43,7 +43,7 @@ Most AI flashcard tools upload your personal notes to remote servers, require ac
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 | Area | Capabilities |
 | :--- | :--- |
@@ -58,7 +58,7 @@ Most AI flashcard tools upload your personal notes to remote servers, require ac
 
 ---
 
-## 🖼️ Interface Preview
+## Interface Preview
 
 <div align="center">
   <img src="docs/assets/screenshot-import.png" alt="Revia — Course Import and Structure Verification UI" width="880" />
@@ -67,13 +67,13 @@ Most AI flashcard tools upload your personal notes to remote servers, require ac
 
 ---
 
-## 🚀 Quick Start (Windows)
+## Quick Start (Windows)
 
 ### Prerequisites
 
 1. **Windows 10 / 11** (Python 3.11, 3.12, or 3.13 installed with `py` launcher or `python` in `PATH`).
 2. **Ollama** installed locally from [ollama.com/download](https://ollama.com/download).
-3. At least one local AI model pulled via Ollama (see [Ollama Setup](#-ollama--ai-models)).
+3. At least one local AI model pulled via Ollama (see [Ollama Setup](#ollama--ai-models)).
 
 ### One-Click Launch
 
@@ -103,7 +103,7 @@ Then open `http://127.0.0.1:8000`.
 
 ---
 
-## 🧠 Ollama & AI Models
+## Ollama & AI Models
 
 Revia communicates exclusively with your local Ollama instance (default `http://127.0.0.1:11434`). Pull a model in your terminal before generating decks:
 
@@ -118,7 +118,7 @@ You can switch models, test the AI connection, or change the local Ollama URL at
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technologies |
 | :--- | :--- |
@@ -131,7 +131,7 @@ You can switch models, test the AI connection, or change the local Ollama URL at
 
 ---
 
-## 📁 Project Architecture
+## Project Architecture
 
 ```text
 revia/
@@ -162,7 +162,7 @@ revia/
 
 ---
 
-## ❓ FAQ & Troubleshooting
+## FAQ & Troubleshooting
 
 <details>
 <summary><strong>Ollama shows as stopped or unavailable</strong></summary>
@@ -194,13 +194,13 @@ Nothing is ever sent externally. Everything is stored locally in `data/revia.db`
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ---
 
-## 🇫🇷 Version française
+## Version française
 
 **Revia** est une application locale de révision avec IA (100 % hors ligne via **Ollama** et **SQLite**, sans compte ni serveur externe) :
 - **Importation intelligente** : PDF (y compris scannés via OCR local), images (`JPG`, `PNG`, `WEBP`), `DOCX` et `TXT` avec reconstruction des titres, colonnes multiples, listes et tableaux.
