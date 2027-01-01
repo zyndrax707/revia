@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/AI-Ollama%20Local-18181B?style=flat-square" alt="Ollama Local" />
     <img src="https://img.shields.io/badge/storage-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
     <a href="LICENSE">
-      <img src="https://img.shields.io/badge/license-MIT-16A34A?style=flat-square" alt="MIT License" />
+      <img src="https://img.shields.io/badge/license-GNU AGPLv3-16A34A?style=flat-square" alt="MIT License" />
     </a>
     <a href="https://ko-fi.com/zyndrax">
       <img src="https://img.shields.io/badge/Ko--fi-Support%20Revia-4F46E5?style=flat-square&logo=ko-fi&logoColor=white" alt="Support Revia on Ko-fi" />
